@@ -1,6 +1,6 @@
 # Sistema de Atendimento — Lanchonete Digital
 
-Trabalho avaliativo — Fundamentos de Computadores (AV1)
+Trabalho avaliativo — Fundamentos de Computação (AV1)
 
 ---
 
