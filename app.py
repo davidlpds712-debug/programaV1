@@ -1,5 +1,5 @@
 # Sistema de Atendimento - Lanchonete Digital
-# AV1 - Fundamentos de Computadores
+# AV1 - Fundamentos de Computação
 
 # === CARDÁPIO (dados internos do sistema) ===
 cardapio: dict = {
